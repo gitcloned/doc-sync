@@ -1,0 +1,9 @@
+# Expected sections in AI output doc for the sample-repo fixture
+# One heading per line. The smoke test checks each of these exists in the output.
+# Headings are matched case-insensitively, partial match is fine.
+
+Architecture
+Data Model
+API
+Dependencies
+Bug Fix

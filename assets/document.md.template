@@ -1,0 +1,28 @@
+# Document Config
+
+docs_folder: {{DOCS_FOLDER}}
+sync_branches: [{{SYNC_BRANCHES}}]
+{{#DOCS_REPO}}docs_repo: {{DOCS_REPO}}
+{{/DOCS_REPO}}categories: [{{CATEGORIES}}]
+
+## Documentation Style
+
+- Short bullets, not paragraphs — one idea per line
+- Tables for structured data (entities, endpoints, dependencies)
+- Decisions in one line: "Chose X over Y — reason"
+- Plain English — no jargon without a plain explanation
+- Simple flow diagrams when useful: A → B → C in a code block
+
+## Documentation Rules
+
+{{CATEGORY_RULES}}
+
+## Documentation Exclusions
+
+- Do not document internal implementation details — only interfaces and decisions
+
+## Documentation Index
+
+| Category | File | Summary | Last synced |
+|---|---|---|---|
+{{INDEX_ROWS}}
